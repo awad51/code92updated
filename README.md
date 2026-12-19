@@ -78,15 +78,7 @@ Opcode embeddings can move inside an L∞ ball of 0.05 × the embedding std, and
 FGSM-Exp is one step, PGD-Exp is 10 steps, and the adaptive XAI attack is 20 steps × 2 restarts with a loud objective and a
 stealthy (explanation-preserving) objective. All of these can be changed in `TrainConfig`.
 
-## Where this implementation has to make choices the paper leaves open
 
-* The baselines are simplified stand-ins that share one interface (see `models.py`). They are not the original authors' code.
-* Eq. 3 and Eq. 12 are not well defined as printed. Eq. 3 is implemented as cross-entropy. Eq. 12 is implemented as an explicit Pareto search over ω,
-  and the deployment point is the candidate with the best worst-case normalised objective.
-* Eq. 9 uses σ(α·logit p + β·(s−0.5) + γ) instead of σ(αp + βs). This keeps it monotone and lets α act as a temperature.
-* EC-ASG adds a cross-entropy term (μ = 1) to the explanation divergence of Eq. 5. Without it, adversarial training gave no robustness.
-  Set `mu=0` in `ec_asg` for the pure form.
-* Eq. 2 is computed on direction-normalised embeddings. The raw squared norm with weight 0.3 collapsed the representation.
 
 ## About the numbers
 
