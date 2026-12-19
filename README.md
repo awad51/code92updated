@@ -63,7 +63,7 @@ sequence length 2000, 500 CFG nodes, lr 1e-4, 80 epochs, 10 EC-ASG steps; this o
 | Loss weights 1 / 0.3 / 0.25 / 0.15 / 0.2, batch 64, Adam, lr x0.5 after epoch 50 | `TrainConfig` |
 | Tables 2-10, Figs. 4-7 | `metrics.py`, `plots.py` |
 
-## The synthetic data
+## The data
 
 There are five classes (benign, trojan, ransomware, spyware, loader) on two platforms. Family-specific opcode motifs and API calls
 are the **causal** features, and the generator knows them. That means causal-alignment claims can be checked against
