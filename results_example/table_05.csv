@@ -1,0 +1,8 @@
+Table 5. False Positive Rate on Benign Obfuscated Software (%)
+Method,False Positive Rate
+HW Algorithm Codesign [3],11.7
+One-Class Robust Detection [8],2.8
+Novel DL Architecture [25],6.1
+Autoencoder-Based Detection [30],4.6
+Opcode Runtime DL [35],8.5
+Proposed Model,2.2

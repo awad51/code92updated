@@ -1,0 +1,8 @@
+Table 7. Expected Calibration Error (ECE)
+Method,ECE
+HW Algorithm Codesign [3],0.037
+One-Class Robust Detection [8],0.056
+Novel DL Architecture [25],0.052
+Autoencoder-Based Detection [30],0.044
+Opcode Runtime DL [35],0.221
+Proposed Model,0.041

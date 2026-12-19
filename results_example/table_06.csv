@@ -1,0 +1,8 @@
+Table 6. Causal Attribution Alignment Score
+Method,Alignment Score,Ground-truth causal precision@k
+HW Algorithm Codesign [3],0.9,0.62
+One-Class Robust Detection [8],0.87,0.48
+Novel DL Architecture [25],0.85,0.53
+Autoencoder-Based Detection [30],0.94,0.56
+Opcode Runtime DL [35],0.77,0.73
+Proposed Model,0.99,0.65

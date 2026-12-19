@@ -1,0 +1,8 @@
+Table 8. Robustness-Explainability Trade-Off Score
+Method,Composite Score
+HW Algorithm Codesign [3],0.87
+One-Class Robust Detection [8],0.86
+Novel DL Architecture [25],0.86
+Autoencoder-Based Detection [30],0.87
+Opcode Runtime DL [35],0.77
+Proposed Model,0.87

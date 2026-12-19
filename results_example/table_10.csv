@@ -1,0 +1,8 @@
+Table 10. Deployment Reliability Score Under Adaptive Attacks
+Method,Reliability Score
+HW Algorithm Codesign [3],0.89
+One-Class Robust Detection [8],0.88
+Novel DL Architecture [25],0.87
+Autoencoder-Based Detection [30],0.88
+Opcode Runtime DL [35],0.64
+Proposed Model,0.89

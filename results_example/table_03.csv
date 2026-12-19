@@ -1,0 +1,8 @@
+Table 3. Adversarial Accuracy Under Explanation-Aware Attacks (%)
+Method,FGSM-Exp,PGD-Exp,Adaptive XAI Attack
+HW Algorithm Codesign [3],96.7,95.0,89.0
+One-Class Robust Detection [8],87.3,91.0,86.7
+Novel DL Architecture [25],88.0,92.3,85.7
+Autoencoder-Based Detection [30],95.0,92.7,86.7
+Opcode Runtime DL [35],69.0,63.3,60.3
+Proposed Model,98.0,92.3,87.7

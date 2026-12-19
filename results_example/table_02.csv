@@ -1,0 +1,8 @@
+Table 2. Overall Malware Detection Accuracy Across Contextual Datasets (%)
+Method,EMBER,Drebin,Obfuscated Benign,Polymorphic Malware
+HW Algorithm Codesign [3],97.3,97.7,88.3,96.5
+One-Class Robust Detection [8],97.1,96.6,97.2,93.5
+Novel DL Architecture [25],96.2,97.1,93.9,95.9
+Autoencoder-Based Detection [30],97.7,97.0,95.4,96.7
+Opcode Runtime DL [35],86.9,82.1,91.5,57.3
+Proposed Model,96.2,97.0,97.8,94.8

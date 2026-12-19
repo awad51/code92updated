@@ -1,0 +1,8 @@
+Table 9. Detection Performance Across Malware Families (F1-Score)
+Method,Trojan,Ransomware,Spyware,Loader
+HW Algorithm Codesign [3],0.97,0.99,0.97,1.0
+One-Class Robust Detection [8],0.96,0.99,0.96,0.97
+Novel DL Architecture [25],0.94,0.99,0.97,0.99
+Autoencoder-Based Detection [30],0.95,0.99,0.97,0.98
+Opcode Runtime DL [35],0.88,0.8,0.87,0.85
+Proposed Model,0.94,0.99,0.96,1.0
